@@ -1,0 +1,10 @@
+numpy>=1.21
+pandas>=1.3
+scipy>=1.7
+cvxopt>=1.3
+scikit-learn>=1.0
+matplotlib>=3.4
+openpyxl>=3.0
+jupyter>=1.0
+# LSTM notebook (optional — only needed for LSTM_MODEL.ipynb)
+tensorflow>=2.10

@@ -1,0 +1,36 @@
+# Raw WESAD dataset (licensed for research use only; not redistributable)
+WESAD/
+*.pkl
+
+# Generated feature artifacts and merged outputs
+data/
+wrangled_data/
+*.csv
+*.xlsx
+
+# Plots (except anything explicitly tracked under docs/)
+*.png
+!docs/**/*.png
+
+# Model checkpoints
+*.h5
+model.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
